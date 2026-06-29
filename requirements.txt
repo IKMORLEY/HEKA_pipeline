@@ -3,4 +3,4 @@ polars
 matplotlib
 seaborn
 jupyter
-load_heka_python @ git+https://github.com/JoeZiminski/load_heka_python.git
+load_heka_python @ git+https://github.com/easy-electrophysiology/load-heka-python.git
