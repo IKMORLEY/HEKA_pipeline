@@ -1,7 +1,5 @@
 # HEKA_pipeline
 
-Electrophysiology data analysis pipeline for HEKA recordings (`Test_BN.ipynb`).
-
 ## Requirements
 
 - Python 3.12
@@ -43,9 +41,3 @@ Electrophysiology data analysis pipeline for HEKA recordings (`Test_BN.ipynb`).
    ```bash
    jupyter notebook Test_BN.ipynb
    ```
-
-## Notes
-
-- `load_heka_python` is not available on PyPI and is installed directly from
-  [its GitHub repository](https://github.com/JoeZiminski/load_heka_python) via the
-  `git+https://` entry in `requirements.txt`.
